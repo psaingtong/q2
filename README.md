@@ -1,4 +1,4 @@
-# q2
+# q2 พัฒนามาจาก https://github.com/CorticalComputer/Book_NeuroevolutionThroughErlang/tree/master/Ch_19
 Feature ที่ใช้งาน<br>
 1.Amplitude Ratio (ratio)<br>
    feature = |H_RX1| / |H_RX2|<br>

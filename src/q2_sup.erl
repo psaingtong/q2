@@ -1,4 +1,5 @@
 -module(q2_sup).
+
 -behaviour(supervisor).
 
 -export([start_link/0]).
@@ -20,14 +21,12 @@ start_link() ->
 %%                  type => worker(),       % optional
 %%                  modules => modules()}   % optional
 init([]) ->
-    %{ok, PktFwdOpts} = application:get_env(q2, packet_forwarder_listen),
     SupFlags = #{
-        strategy => one_for_one,
-        intensity => 2,
-        period => 10
+        strategy => one_for_all,
+        intensity => 0,
+        period => 1
     },
-    ChildSpecs = [
-        ],
+    ChildSpecs = [],
     {ok, {SupFlags, ChildSpecs}}.
 
 %% internal functions
